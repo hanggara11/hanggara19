@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+model_kelulusan_dt.joblib
+confusion_matrix_dt.png
+decision_tree_viz.png
+config.json
